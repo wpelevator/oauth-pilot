@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.3 (2026-11-22)
+
+- Refresh the bundled Composer dependencies without changing PHP compatibility. ([`2a12e55`](https://github.com/wpelevator/basement/commit/2a12e556747ffdb182f8961d98b6115048ab69af))
+
 ## 0.7.2 (2026-09-11)
 
 - OAuth Pilot updates, and the Update Pilot plugin installed from the "Install" prompt, are now verified against the WP Elevator signing key. An update or install with a missing or invalid signature is refused.
